@@ -1,0 +1,79 @@
+.documentExpiryReminder {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.container {
+  padding: 10px;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 10px;
+}
+
+.column {
+  flex: 1;
+  padding: 10px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.expired {
+  background-color: #ffd6d6;
+}
+
+.soon {
+  background-color: #fff4cc;
+}
+
+.ok {
+  background-color: #e6ffed;
+}
+
+.legend {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.legendItem {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.box {
+  width: 12px;
+  height: 12px;
+  display: inline-block;
+  background: #ff6b6b;
+  border-radius: 2px;
+}
+
+.boxSoon {
+  width: 12px;
+  height: 12px;
+  display: inline-block;
+  background: #ffd166;
+  border-radius: 2px;
+}
+
+.boxOk {
+  width: 12px;
+  height: 12px;
+  display: inline-block;
+  background: #6be28a;
+  border-radius: 2px;
+}
